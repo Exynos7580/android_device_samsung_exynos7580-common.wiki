@@ -1,4 +1,4 @@
-Manifest
+Manifest for `lineage-15.1`
 
 ```
 <manifest>
