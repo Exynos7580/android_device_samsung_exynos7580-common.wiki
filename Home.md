@@ -45,9 +45,6 @@ Manifest for `lineage-15.1`
 	<!-- LineageOS Repositories -->
 	<!-- ************************* -->
 
-	<!-- External -->
-	<project name="LineageOS/android_external_stlport" path="external/stlport" remote="github" revision="lineage-15.1" />
-
 	<!-- Packages -->
 	<project name="LineageOS/android_packages_resources_devicesettings" path="packages/resources/devicesettings" remote="github" revision="lineage-15.1" />
 	<project name="LineageOS/android_packages_apps_FlipFlap" path="packages/apps/FlipFlap" remote="github" revision="lineage-15.1" />
