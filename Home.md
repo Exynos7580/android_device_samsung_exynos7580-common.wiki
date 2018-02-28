@@ -27,7 +27,6 @@ Manifest for `lineage-15.1`
 
 	<!-- Hardware -->
 	<project name="Exynos7580/android_hardware_samsung_slsi-cm_exynos7580" path="hardware/samsung_slsi-cm/exynos7580" remote="github" revision="lineage-15.1" />
-	<project name="Exynos7580/android_hardware_samsung" path="hardware/samsung" remote="github" revision="lineage-15.1" />
 
 	<!-- Protobuf 2.6 -->
 	<project name="Exynos7580/android_external_protobuf-compat-2.6" path="external/protobuf-compat-2.6" remote="github" revision="lineage-15.0" />
@@ -40,6 +39,7 @@ Manifest for `lineage-15.1`
 	<project name="TeamNexus/android_hardware_samsung_slsi-cm_exynos" path="hardware/samsung_slsi-cm/exynos" remote="github" revision="nx-8.1" />
 	<project name="TeamNexus/android_hardware_samsung_slsi-cm_exynos5" path="hardware/samsung_slsi-cm/exynos5" remote="github" revision="nx-8.1" />
 	<project name="TeamNexus/android_hardware_samsung_slsi-cm_openmax" path="hardware/samsung_slsi-cm/openmax" remote="github" revision="nx-8.1" />
+	<project name="TeamNexus/android_hardware_samsung" path="hardware/samsung" remote="github" revision="nx-8.1" />
 
 	<!-- ************************* -->
 	<!-- LineageOS Repositories -->
